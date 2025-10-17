@@ -27,3 +27,9 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+# Fichiers IntelliJ IDEA
+.idea/
+*.iml
+out/
+target/
